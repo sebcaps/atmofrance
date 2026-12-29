@@ -2,7 +2,8 @@
     "config": {
         "error": {
             "auth": "Impossivel obter o token de autenticação verifica as tuas credenciais",
-            "noinsee": "Impossivel obter o código INSEE verifica o teu código portal ou então os logs."
+            "noinsee": "Impossivel obter o código INSEE verifica o teu código portal ou então os logs.",
+            "need_one_option": "Tens de selecionar pelo menos uma opção"
         },
         "step": {
             "user": {
@@ -26,6 +27,43 @@
                 },
                 "title": "Muitos Resultados encontrados",
                 "description": "Seleciona a cidade"
+            },
+            "sensors_type": {
+                "data": {
+                    "include_pollution": "Indicadores de poluição",
+                    "include_pollen": "Indicadores de pólen"
+                },
+                "title": "Seleção do tipo de indicador",
+                "description": "Seleciona o tipo de sensor"
+            },
+            "forecast_sensor_type": {
+                "data": {
+                    "include_pollen_forecast": "Previsão de pólen",
+                    "include_pollution_forecast": "Previsão de poluição"
+                },
+                "title": "Seleção do tipo de indicador de previsão",
+                "description": "Seleciona o tipo de sensor"
+            }
+        }
+    },
+    "options": {
+        "error": {
+            "need_one_option": "Tens de selecionar pelo menos uma opção"
+        },
+        "step": {
+            "init": {
+                "data": {
+                    "include_pollution": "Indicadores de poluição",
+                    "include_pollen": "Indicadores de pólen"
+                },
+                "description": "Seleciona o tipo de sensor"
+            },
+            "forecast": {
+                "data": {
+                    "include_pollen_forecast": "Previsão de pólen",
+                    "include_pollution_forecast": "Previsão de poluição"
+                },
+                "description": "Seleciona o tipo de sensor"
             }
         }
     }
